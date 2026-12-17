@@ -1,0 +1,5 @@
+{"object": "page", "data": [
+  {"object": "bucket", "start_time": 1796083200, "end_time": 1796169600, "results": [
+    {"object": "organization.usage.embeddings.result", "input_tokens": 700, "num_model_requests": 7, "project_id": "proj_hermes", "user_id": null, "api_key_id": "key_m1", "model": "text-embedding-3-small"}
+  ]}
+], "has_more": false, "next_page": null}

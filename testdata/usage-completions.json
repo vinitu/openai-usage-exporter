@@ -1,0 +1,6 @@
+{"object": "page", "data": [
+  {"object": "bucket", "start_time": 1796083200, "end_time": 1796169600, "results": [
+    {"object": "organization.usage.completions.result", "input_tokens": 1000, "output_tokens": 200, "input_cached_tokens": 400, "input_audio_tokens": 0, "output_audio_tokens": 0, "num_model_requests": 10, "project_id": "proj_hermes", "user_id": null, "api_key_id": "key_h1", "model": "gpt-6-luna", "batch": null},
+    {"object": "organization.usage.completions.result", "input_tokens": 100, "output_tokens": 50, "input_cached_tokens": 0, "input_audio_tokens": 0, "output_audio_tokens": 0, "num_model_requests": 2, "project_id": "proj_default", "user_id": null, "api_key_id": "key_d1", "model": "gpt-5.4-nano", "batch": null}
+  ]}
+], "has_more": true, "next_page": "page_AAA"}
