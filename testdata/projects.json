@@ -1,0 +1,5 @@
+{"object": "list", "data": [
+  {"id": "proj_hermes", "object": "organization.project", "name": "hermes", "created_at": 1790000000, "archived_at": null, "status": "active"},
+  {"id": "proj_default", "object": "organization.project", "name": "Default project", "created_at": 1700000000, "archived_at": null, "status": "active"},
+  {"id": "proj_old", "object": "organization.project", "name": "Old", "created_at": 1700000000, "archived_at": 1780000000, "status": "archived"}
+], "first_id": "proj_hermes", "last_id": "proj_old", "has_more": false}

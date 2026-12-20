@@ -1,0 +1,4 @@
+{"object": "list", "data": [
+  {"object": "organization.project.api_key", "redacted_value": "sk-...test3", "name": "openai-exporter", "created_at": 1795000000, "last_used_at": null, "id": "key_d1",
+   "owner": {"type": "user", "user": {"object": "organization.user", "id": "user_1", "name": "Test User", "email": "user@example.com", "role": "owner", "added_at": 1700000000}}}
+], "first_id": "key_d1", "last_id": "key_d1", "has_more": false}
